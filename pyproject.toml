@@ -1,0 +1,32 @@
+[project]
+name = "game-price-radar"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Evison",email = "evison.pacheco21@gmail.com"}
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi (>=0.165.2,<0.166.0)",
+    "uvicorn[standard] (>=0.56.0,<0.57.0)",
+    "sqlalchemy (>=2.1.10,<3.0.0)",
+    "psycopg[binary] (>=3.3.10,<4.0.0)",
+    "alembic (>=1.20.1,<2.0.0)",
+    "celery[redis] (>=5.7.0,<6.0.0)",
+    "pydantic-settings (>=2.16.4,<3.0.0)",
+    "httpx (>=0.29.0,<0.30.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.2.0,<10.0.0)",
+    "ruff (>=0.17.6,<0.18.0)"
+]
